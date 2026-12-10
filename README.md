@@ -27,7 +27,7 @@ Desenvolver uma proposta de melhoria para a ASE Camalandua Comércio e Serviços
 - `08-referencias/`: fontes e referências utilizadas.
 
 ## Vídeo 
-A processar ...
+[A processar ...]https://youtu.be/6RIlBZZ5-04 
 
 ## Privacidade 
 Este repositório público não contém nomes completos, RAs ou outros dados pessoais dos integrantes. A identificação acadêmica consta somente no documento final enviado ao professor.
