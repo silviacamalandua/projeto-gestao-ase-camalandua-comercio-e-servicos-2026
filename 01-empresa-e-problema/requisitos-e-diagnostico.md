@@ -4,7 +4,7 @@ A ASE Camalandua Comércio e Serviços apresenta dificuldades relacionadas à or
 
 Considerando o cenário analisado, foi identificado que uma das principais causas desse problema é a falta de comunicação eficiente entre os colaboradores e a ausência de uma definição clara de responsabilidades para determinadas atividades.
 
-Essa situação pode gerar a duplicação de tarefas, uma vez que mais de um funcionário pode executar a mesma atividade sem ter conhecimento de que ela já foi atribuída ou iniciada por outra pessoa. Também pode ocorrer o problema inverso, no qual determinadas tarefas deixam de ser realizadas por não haver um reponsável claramente definido.
+Essa situação pode gerar a duplicação de tarefas, uma vez que mais de um funcionário pode executar a mesma atividade sem ter conhecimento de que ela já foi atribuída ou iniciada por outra pessoa. Também pode ocorrer o problema inverso, no qual determinadas tarefas deixam de ser realizadas por não haver um responsável claramente definido.
 
 A falta de organização das atividades e de acompanhamento do andamento das tarefas pode dificultar na execução dos serviços e aumentar o tempo necessário para a sua conclusão.
 

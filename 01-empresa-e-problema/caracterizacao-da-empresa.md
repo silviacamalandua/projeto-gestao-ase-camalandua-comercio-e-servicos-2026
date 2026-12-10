@@ -6,4 +6,4 @@ A empresa atua no setor de comércio e prestação de serviços, tendo como prin
 
 Seus clientes são empresas e organizações que necessitam adquirir caminhões, peças de reposição ou contratar serviços relacionados à manutenção e ao reparo desses veículos.
 
-No funcionamento interno da empresa, diferentes atividas precisam ser distribuídas entre os colaboradores, incluindo tarefas relacionadas ao atendimento aos clientes, vendas, controle e fornecimento de peças, manutenção, reparo e os demais processos administrativos e operacionais da empresa.
+No funcionamento interno da empresa, diferentes atividades precisam ser distribuídas entre os colaboradores, incluindo tarefas relacionadas ao atendimento aos clientes, vendas, controle e fornecimento de peças, manutenção, reparo e os demais processos administrativos e operacionais da empresa.

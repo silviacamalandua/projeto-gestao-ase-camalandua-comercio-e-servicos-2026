@@ -26,8 +26,6 @@ Desenvolver uma proposta de melhoria para a ASE Camalandua Comércio e Serviços
 - `07-video/`: roteiro e link do youtube não listado.
 - `08-referencias/`: fontes e referências utilizadas.
 
-## Como executar
-A processar ...
 ## Vídeo 
 A processar ...
 
